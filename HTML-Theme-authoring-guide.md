@@ -1,6 +1,6 @@
 # Theme authoring guide
 
-> **Guides:** [HTML Template Guide](/admin/themes/docs) | [C# Template Guide](/admin/themes/docs-csharp)
+> **Guides:** [HTML Template Guide](https://github.com/ASP-NET-Web-Forms-Club/Hearth-CMS/wiki/HTML-Theme-authoring-guide) | [C# Template Guide](https://github.com/ASP-NET-Web-Forms-Club/Hearth-CMS/wiki/C%23-Template-authoring-guide-(CsTemplate))
 
 ## Two template engines
 
